@@ -57,3 +57,7 @@ nav:
   - Architecture: ARCHITECTURE.md
   - macOS build notes: MACOS.md
   - Release process: RELEASE.md
+
+# FreeCore "Free apps" button (shared across A-Hackers-Guide sites)
+extra_javascript:
+  - https://a-hackers-guide.github.io/FreeCore/launcher.js
